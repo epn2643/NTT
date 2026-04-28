@@ -1,0 +1,462 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Apr  5 19:16:54 2026
+# Process ID         : 41588
+# Current directory  : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.runs/synth_1
+# Command line       : vivado.exe -log NTT_RTL_AXI_Final.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source NTT_RTL_AXI_Final.tcl
+# Log file           : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.runs/synth_1/NTT_RTL_AXI_Final.vds
+# Journal file       : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.runs/synth_1\vivado.jou
+# Running On         : EliotsPC
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 5 5600X 6-Core Processor             
+# CPU Frequency      : 3700 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 17084 MB
+# Swap memory        : 20401 MB
+# Total Virtual      : 37485 MB
+# Available Virtual  : 4189 MB
+#-----------------------------------------------------------
+source NTT_RTL_AXI_Final.tcl -notrace
+create_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:08 . Memory (MB): peak = 562.023 ; gain = 254.871
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.2/Vivado/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.srcs/utils_1/imports/synth_1/NTT_RTL_AXI_Final.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.srcs/utils_1/imports/synth_1/NTT_RTL_AXI_Final.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top NTT_RTL_AXI_Final -part xc7z020clg400-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 33356
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1346.566 ; gain = 540.102
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'NTT_RTL_AXI_Final' [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/NTT_RTL_AXI_Final.v:4]
+INFO: [Synth 8-6157] synthesizing module 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI' [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v:4]
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 11 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v:139]
+INFO: [Synth 8-6157] synthesizing module 'NTT_Multiple' [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/NTT_Multiple.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Memory' [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/Memory.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_0' [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.runs/synth_1/.Xil/Vivado-41588-EliotsPC/realtime/blk_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_0' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.runs/synth_1/.Xil/Vivado-41588-EliotsPC/realtime/blk_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Memory' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/Memory.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Control_Unit' [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/Control_Unit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Control_Unit' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/Control_Unit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Butterfly_Unit' [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/Butterfly_Unit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'mult_gen_0' [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.runs/synth_1/.Xil/Vivado-41588-EliotsPC/realtime/mult_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'mult_gen_0' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.runs/synth_1/.Xil/Vivado-41588-EliotsPC/realtime/mult_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Butterfly_Unit' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/Butterfly_Unit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_1' [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.runs/synth_1/.Xil/Vivado-41588-EliotsPC/realtime/blk_mem_gen_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_1' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.runs/synth_1/.Xil/Vivado-41588-EliotsPC/realtime/blk_mem_gen_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'NTT_Multiple' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/NTT_Multiple.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'NTT_RTL_AXI_Final' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/NTT_RTL_AXI_Final.v:4]
+WARNING: [Synth 8-6014] Unused sequential element axi_awaddr_reg was removed.  [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v:134]
+WARNING: [Synth 8-6014] Unused sequential element wea_ram_reg was removed.  [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v:222]
+WARNING: [Synth 8-7129] Port rj[31] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[30] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[29] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[28] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[27] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[26] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[25] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[24] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[23] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[22] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[21] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[20] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[19] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[18] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[17] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[16] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[31] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[30] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[29] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[28] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[27] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[26] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[25] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[24] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[23] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[22] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[21] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[20] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[19] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[18] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[17] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[16] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst in module Memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ext_we_a[0] in module Memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWADDR[1] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWADDR[0] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[2] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[1] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[0] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_WSTRB[3] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_WSTRB[2] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_WSTRB[1] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_WSTRB[0] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[2] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[1] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[0] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1478.027 ; gain = 671.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1478.027 ; gain = 671.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1478.027 ; gain = 671.562
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 1478.027 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_0'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_0'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_1'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_1'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_1_BRAM_0'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_1_BRAM_0'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_1_BRAM_1'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_1_BRAM_1'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_2_BRAM_0'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_2_BRAM_0'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_2_BRAM_1'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_2_BRAM_1'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_3_BRAM_0'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_3_BRAM_0'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_3_BRAM_1'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_3_BRAM_1'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_0/NTT_MULT'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_0/NTT_MULT'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_1/NTT_MULT'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_1/NTT_MULT'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_2/NTT_MULT'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_2/NTT_MULT'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_3/NTT_MULT'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_3/NTT_MULT'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_1/blk_mem_gen_1/blk_mem_gen_1_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/ROM_inst'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.gen/sources_1/ip/blk_mem_gen_1/blk_mem_gen_1/blk_mem_gen_1_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/ROM_inst'
+Parsing XDC File [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/zybo_ooc.xdc]
+Finished Parsing XDC File [C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/zybo_ooc.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1545.367 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.052 . Memory (MB): peak = 1545.367 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1545.367 ; gain = 738.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1545.367 ; gain = 738.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1545.367 ; gain = 738.902
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_write_reg' in module 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI'
+INFO: [Synth 8-802] inferred FSM for state register 'state_read_reg' in module 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   Widle |                               00 |                               00
+                   Waddr |                               01 |                               01
+                   Wdata |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_write_reg' using encoding 'sequential' in module 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   Ridle |                               00 |                               00
+                   Raddr |                               01 |                               01
+                    Rmem |                               10 |                               10
+                   Rdata |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_read_reg' using encoding 'sequential' in module 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1545.367 ; gain = 738.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   4 Input   64 Bit       Adders := 4     
+	   3 Input   32 Bit       Adders := 5     
+	   2 Input   32 Bit       Adders := 1     
+	   5 Input   16 Bit       Adders := 4     
+	   2 Input   16 Bit       Adders := 4     
+	   3 Input   16 Bit       Adders := 4     
+	   2 Input    8 Bit       Adders := 2     
+	   2 Input    7 Bit       Adders := 2     
+	   3 Input    7 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 8     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 3     
++---Registers : 
+	               64 Bit    Registers := 4     
+	               32 Bit    Registers := 7     
+	               16 Bit    Registers := 16    
+	               11 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                7 Bit    Registers := 1     
+	                6 Bit    Registers := 13    
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 3     
+	                1 Bit    Registers := 12    
++---Muxes : 
+	   4 Input   32 Bit        Muxes := 2     
+	   2 Input   32 Bit        Muxes := 60    
+	   3 Input   32 Bit        Muxes := 2     
+	   2 Input    6 Bit        Muxes := 39    
+	   4 Input    6 Bit        Muxes := 8     
+	   3 Input    6 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 1     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 5     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 28    
+	   4 Input    1 Bit        Muxes := 11    
+	   3 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port rj[31] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[30] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[29] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[28] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[27] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[26] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[25] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[24] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[23] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[22] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[21] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[20] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[19] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[18] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[17] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[16] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[31] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[30] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[29] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[28] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[27] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[26] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[25] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[24] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[23] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[22] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[21] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[20] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[19] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[18] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[17] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[16] in module Butterfly_Unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[31] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[30] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[29] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[28] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[27] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[26] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[25] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[24] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[23] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[22] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[21] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[20] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[19] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[18] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[17] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rj[16] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[31] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[30] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[29] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[28] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[27] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rjl[26] in module Butterfly_Unit__xdcDup__3 is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1552.195 ; gain = 745.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1686.016 ; gain = 879.551
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1719.309 ; gain = 912.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 1719.309 ; gain = 912.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1947.293 ; gain = 1140.828
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1947.293 ; gain = 1140.828
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1947.293 ; gain = 1140.828
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1947.293 ; gain = 1140.828
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1947.293 ; gain = 1140.828
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1947.293 ; gain = 1140.828
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------------+-------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name       | RTL Name                                                                            | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------------+-------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|NTT_RTL_AXI_Final | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/BU_waddr_rj_reg[5]  | 4      | 6     | YES          | NO                 | YES               | 6      | 0       | 
+|NTT_RTL_AXI_Final | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/BU_waddr_rjl_reg[5] | 4      | 6     | YES          | NO                 | YES               | 6      | 0       | 
++------------------+-------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |blk_mem_gen_1 |         1|
+|2     |mult_gen_0    |         4|
+|3     |blk_mem_gen_0 |         8|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+--------------+------+
+|      |Cell          |Count |
++------+--------------+------+
+|1     |blk_mem_gen   |     1|
+|2     |blk_mem_gen_0 |     7|
+|9     |blk_mem_gen   |     1|
+|10    |mult_gen      |     1|
+|11    |mult_gen_0    |     3|
+|14    |CARRY4        |   108|
+|15    |LUT1          |    23|
+|16    |LUT2          |   460|
+|17    |LUT3          |   223|
+|18    |LUT4          |   132|
+|19    |LUT5          |   198|
+|20    |LUT6          |   540|
+|21    |MUXF7         |     1|
+|22    |SRL16E        |    12|
+|23    |FDRE          |   648|
+|24    |FDSE          |     1|
++------+--------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1947.293 ; gain = 1140.828
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 142 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:20 ; elapsed = 00:00:29 . Memory (MB): peak = 1947.293 ; gain = 1073.488
+Synthesis Optimization Complete : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1947.293 ; gain = 1140.828
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.029 . Memory (MB): peak = 1956.410 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 109 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1960.109 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: aaf86809
+INFO: [Common 17-83] Releasing license: Synthesis
+47 Infos, 102 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:34 ; elapsed = 00:00:44 . Memory (MB): peak = 1960.109 ; gain = 1385.070
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1960.109 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.runs/synth_1/NTT_RTL_AXI_Final.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file NTT_RTL_AXI_Final_utilization_synth.rpt -pb NTT_RTL_AXI_Final_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Apr  5 19:17:49 2026...

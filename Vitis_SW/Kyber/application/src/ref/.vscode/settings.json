@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "indcpa.h": "c",
+        "stdint.h": "c",
+        "randombytes.h": "c",
+        "stddef.h": "c"
+    }
+}

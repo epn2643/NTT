@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7z020clg400-1" LaunchTime="1775431012">
+  <File Type="REPORTS-TCL" Name="NTT_RTL_AXI_Final_reports.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="Kyber_NTT_Multiple_AXI_power_summary_routed.pb"/>
+  <File Type="BITSTR-MMI" Name="NTT_RTL_AXI_Final.mmi"/>
+  <File Type="OPT-DRC" Name="Kyber_NTT_Multiple_AXI_drc_opted.rpt"/>
+  <File Type="BG-DRC" Name="NTT_RTL_AXI_Final.drc"/>
+  <File Type="ROUTE-STATUS-PB" Name="Kyber_NTT_Multiple_AXI_route_status.pb"/>
+  <File Type="BG-BGN" Name="NTT_RTL_AXI_Final.bgn"/>
+  <File Type="PLACE-UTIL" Name="Kyber_NTT_Multiple_AXI_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="Kyber_NTT_Multiple_AXI_utilization_placed.pb"/>
+  <File Type="PLACE-IO" Name="Kyber_NTT_Multiple_AXI_io_placed.rpt"/>
+  <File Type="BG-BIN" Name="NTT_RTL_AXI_Final.bin"/>
+  <File Type="PLACE-CTRL" Name="Kyber_NTT_Multiple_AXI_control_sets_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="Kyber_NTT_Multiple_AXI_power_routed.rpx"/>
+  <File Type="BITSTR-MSK" Name="NTT_RTL_AXI_Final.msk"/>
+  <File Type="BITSTR-RBT" Name="NTT_RTL_AXI_Final.rbt"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="Kyber_NTT_Multiple_AXI_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="Kyber_NTT_Multiple_AXI_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="Kyber_NTT_Multiple_AXI_route_status.rpt"/>
+  <File Type="PA-TCL" Name="NTT_RTL_AXI_Final.tcl"/>
+  <File Type="ROUTE-PWR" Name="Kyber_NTT_Multiple_AXI_power_routed.rpt"/>
+  <File Type="ROUTE-DRC" Name="Kyber_NTT_Multiple_AXI_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="Kyber_NTT_Multiple_AXI_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="Kyber_NTT_Multiple_AXI_drc_routed.pb"/>
+  <File Type="BITSTR-SYSDEF" Name="NTT_RTL_AXI_Final.sysdef"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="Kyber_NTT_Multiple_AXI_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="Kyber_NTT_Multiple_AXI_methodology_drc_routed.rpx"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="NTT_RTL_AXI_Final.ltx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="Kyber_NTT_Multiple_AXI_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-SIMILARITY" Name="Kyber_NTT_Multiple_AXI_incremental_reuse_routed.rpt"/>
+  <File Type="RDI-RDI" Name="NTT_RTL_AXI_Final.vdi"/>
+  <File Type="ROUTE-CLK" Name="Kyber_NTT_Multiple_AXI_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="Kyber_NTT_Multiple_AXI_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="Kyber_NTT_Multiple_AXI_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="Kyber_NTT_Multiple_AXI_bus_skew_routed.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="Kyber_NTT_Multiple_AXI_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="Kyber_NTT_Multiple_AXI_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="Kyber_NTT_Multiple_AXI_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="Kyber_NTT_Multiple_AXI_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="Kyber_NTT_Multiple_AXI_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BG-BIT" Name="NTT_RTL_AXI_Final.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="Kyber_NTT_Multiple_AXI_bus_skew_postroute_physopted.pb"/>
+  <File Type="BITSTR-NKY" Name="NTT_RTL_AXI_Final.nky"/>
+  <File Type="BITSTR-BMM" Name="NTT_RTL_AXI_Final_bd.bmm"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="OPT-HWDEF" Name="NTT_RTL_AXI_Final.hwdef"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="NTT_RTL_AXI_Final_incremental_reuse_pre_placed.rpt"/>
+  <File Type="ROUTE-DCP" Name="NTT_RTL_AXI_Final_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="NTT_RTL_AXI_Final_routed_error.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="NTT_RTL_AXI_Final_routed_bb.dcp"/>
+  <File Type="ROUTE-TIMING-PB" Name="NTT_RTL_AXI_Final_timing_summary_routed.pb"/>
+  <File Type="OPT-DCP" Name="NTT_RTL_AXI_Final_opt.dcp"/>
+  <File Type="PLACE-DCP" Name="NTT_RTL_AXI_Final_placed.dcp"/>
+  <File Type="PWROPT-DCP" Name="NTT_RTL_AXI_Final_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="NTT_RTL_AXI_Final_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="NTT_RTL_AXI_Final_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="NTT_RTL_AXI_Final_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="NTT_RTL_AXI_Final_postroute_physopt_bb.dcp"/>
+  <File Type="PDI-FILE" Name="NTT_RTL_AXI_Final.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="NTT_RTL_AXI_Final_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="NTT_RTL_AXI_Final_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="NTT_RTL_AXI_Final.rcfi"/>
+  <File Type="CFI_FILE" Name="NTT_RTL_AXI_Final.cfi"/>
+  <File Type="RNPI_FILE" Name="NTT_RTL_AXI_Final.rnpi"/>
+  <File Type="NPI_FILE" Name="NTT_RTL_AXI_Final.npi"/>
+  <File Type="RBD_FILE" Name="NTT_RTL_AXI_Final.rbd"/>
+  <File Type="ROUTE-RQS" Name="NTT_RTL_AXI_Final_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="NTT_RTL_AXI_Final_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="MMI-FILE" Name="NTT_RTL_AXI_Final.mmi"/>
+  <File Type="BIF-FILE" Name="NTT_RTL_AXI_Final.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="NTT_RTL_AXI_Final_boot.bif"/>
+  <File Type="PL-BIF-FILE" Name="NTT_RTL_AXI_Final_pld.bif"/>
+  <File Type="LTX-FILE" Name="NTT_RTL_AXI_Final.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="NTT_RTL_AXI_Final_boot.ltx"/>
+  <File Type="PL-LTX-FILE" Name="NTT_RTL_AXI_Final_pld.ltx"/>
+  <File Type="RCDO-FILE" Name="NTT_RTL_AXI_Final.rcdo"/>
+  <File Type="MARKER-RCDO-FILE" Name="NTT_RTL_AXI_Final_markers.rcdo"/>
+  <File Type="PL-RCDO-FILE" Name="NTT_RTL_AXI_Final_pld.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="NTT_RTL_AXI_Final_markers.rnpi"/>
+  <File Type="BOOT_RNPI_FILE" Name="NTT_RTL_AXI_Final_boot.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="NTT_RTL_AXI_Final_pld.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="NTT_RTL_AXI_Final_boot_markers.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="NTT_RTL_AXI_Final_pld_markers.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="NTT_RTL_AXI_Final_pld_mask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="NTT_RTL_AXI_Final_pld_shutdown.rnpi"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="NTT_RTL_AXI_Final_pld_unmask.rnpi"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="NTT_RTL_AXI_Final_pld_clear.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="NTT_RTL_AXI_Final_pld_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="NTT_RTL_AXI_Final_pld_mask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="NTT_RTL_AXI_Final_pld_unmask_markers.rcdo"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="NTT_RTL_AXI_Final_pld_unmask.rcdo"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="NTT_RTL_AXI_Final.nts"/>
+  <File Type="NOC_SOLUTION_FILE" Name="NTT_RTL_AXI_Final.ncr"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/Code/NTT_Zeta.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/ip_repo/component.xml">
+      <FileInfo SFType="IPXACT"/>
+    </File>
+    <File Path="$PPRDIR/Code/Butterfly_Unit.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/Code/Control_Unit.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/Code/Memory.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/Code/NTT_Multiple.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/Code/NTT_RTL_AXI_Final.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="NTT_RTL_AXI_Final"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/Code/zybo_ooc.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="out_of_context"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/NTT_RTL_AXI_Final.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+    <Step Id="write_device_image"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="blk_mem_gen_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="blk_mem_gen_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="mult_gen_0"/>
+</GenRun>

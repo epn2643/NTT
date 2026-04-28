@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Apr  8 15:00:30 2026
+# Process ID         : 13440
+# Current directory  : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pingpong/Kyber_Pipelined_PingPong.runs/blk_mem_gen_2_synth_1
+# Command line       : vivado.exe -log blk_mem_gen_2.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source blk_mem_gen_2.tcl
+# Log file           : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pingpong/Kyber_Pipelined_PingPong.runs/blk_mem_gen_2_synth_1/blk_mem_gen_2.vds
+# Journal file       : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pingpong/Kyber_Pipelined_PingPong.runs/blk_mem_gen_2_synth_1\vivado.jou
+# Running On         : EliotsLaptop
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 6800U with Radeon Graphics         
+# CPU Frequency      : 2695 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16312 MB
+# Swap memory        : 9126 MB
+# Total Virtual      : 25438 MB
+# Available Virtual  : 4573 MB
+#-----------------------------------------------------------
+source blk_mem_gen_2.tcl -notrace
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:06 . Memory (MB): peak = 561.848 ; gain = 254.098
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pingpong/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.2/Vivado/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pingpong/Kyber_Pipelined_PingPong.cache/ip 
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP blk_mem_gen_2, cache-ID = 95a8c2a149c3c420.
+INFO: [Common 17-206] Exiting Vivado at Wed Apr  8 15:00:41 2026...

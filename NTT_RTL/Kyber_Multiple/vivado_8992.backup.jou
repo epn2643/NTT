@@ -1,0 +1,50 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Apr 13 13:40:37 2026
+# Process ID         : 8992
+# Current directory  : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent4508 C:\Users\eliot\Documents\Project\NTT_RTL\Kyber_Multiple\Kyber_Multiple.xpr
+# Log file           : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/vivado.log
+# Journal file       : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple\vivado.jou
+# Running On         : EliotsLaptop
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 6800U with Radeon Graphics         
+# CPU Frequency      : 2695 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16312 MB
+# Swap memory        : 9126 MB
+# Total Virtual      : 25438 MB
+# Available Virtual  : 7641 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.xpr
+update_compile_order -fileset sources_1
+generate_target Simulation [get_files C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.srcs/sources_1/ip/blk_mem_gen_1/blk_mem_gen_1.xci]
+export_ip_user_files -of_objects [get_files C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.srcs/sources_1/ip/blk_mem_gen_1/blk_mem_gen_1.xci] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.srcs/sources_1/ip/blk_mem_gen_1/blk_mem_gen_1.xci] -directory C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.ip_user_files -ipstatic_source_dir C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.cache/compile_simlib/modelsim} {questa=C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.cache/compile_simlib/questa} {riviera=C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.cache/compile_simlib/riviera} {activehdl=C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+launch_simulation
+open_wave_config C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/NTT_Multiple_TB_behav.wcfg
+source NTT_tb.tcl
+ipx::package_project -root_dir C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/ip_repo -vendor xilinx.com -library user -taxonomy /UserIP -import_files -set_current false -force
+ipx::unload_core c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/ip_repo/component.xml
+ipx::edit_ip_in_project -upgrade true -name tmp_edit_project -directory C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/ip_repo c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/ip_repo/component.xml
+update_compile_order -fileset sources_1
+current_project Kyber_Multiple
+update_compile_order -fileset sources_1
+current_project tmp_edit_project
+ipx::merge_project_changes files [ipx::current_core]
+set_property core_revision 2 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+update_ip_catalog -rebuild -repo_path c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/ip_repo
+close_sim

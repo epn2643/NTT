@@ -1,0 +1,55 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Apr  7 19:31:01 2026
+# Process ID         : 12324
+# Current directory  : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent6744 C:\Users\eliot\Documents\Project\NTT_RTL\Kyber_Multiple\Kyber_Multiple.xpr
+# Log file           : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/vivado.log
+# Journal file       : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple\vivado.jou
+# Running On         : EliotsPC
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 5 5600X 6-Core Processor             
+# CPU Frequency      : 3700 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 17084 MB
+# Swap memory        : 23709 MB
+# Total Virtual      : 40793 MB
+# Available Virtual  : 7451 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Kyber_Multiple.xpr
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/NTT_RTL_AXI_Final.v] -no_script -reset -force -quiet
+remove_files  C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/NTT_RTL_AXI_Final.v
+add_files -norecurse C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/Code/Kyber_NTT_Multiple_AXI.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+open_run impl_1
+report_utilization -hierarchical_min_primitive_count 50 -name utilization_1
+launch_simulation
+launch_simulation
+synth_design -top Kyber_NTT_Multiple_AXI -part xc7z020clg400-1 -lint 
+launch_simulation
+open_wave_config C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/NTT_Multiple_TB_behav.wcfg
+source NTT_tb.tcl
+save_wave_config {C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/NTT_Multiple_TB_behav.wcfg}
+current_wave_config {NTT_Multiple_TB_behav.wcfg}
+add_wave {{/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/addrb_ram}} 
+current_wave_config {NTT_Multiple_TB_behav.wcfg}
+add_wave {{/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARVALID}} 
+current_wave_config {NTT_Multiple_TB_behav.wcfg}
+add_wave {{/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARREADY}} 
+save_wave_config {C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/NTT_Multiple_TB_behav.wcfg}
+current_wave_config {NTT_Multiple_TB_behav.wcfg}
+add_wave {{/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARADDR}} 
+save_wave_config {C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/NTT_Multiple_TB_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Multiple/NTT_Multiple_TB_behav.wcfg
+source NTT_tb.tcl
+close_sim

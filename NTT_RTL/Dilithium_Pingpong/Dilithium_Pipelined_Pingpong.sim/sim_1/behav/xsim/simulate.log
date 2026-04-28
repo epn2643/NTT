@@ -1,0 +1,8 @@
+Time resolution is 1 ps
+Block Memory Generator module NTT_tb.dut.NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst.NTT_inst.NTT_RAM_0.inst.native_mem_module.blk_mem_gen_v8_4_12_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+Block Memory Generator module NTT_tb.dut.NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst.NTT_inst.NTT_RAM_1.inst.native_mem_module.blk_mem_gen_v8_4_12_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+ Block Memory Generator module loading initial data...
+ Block Memory Generator data initialization complete.
+Block Memory Generator module NTT_tb.dut.NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst.NTT_inst.NTT_ROM.inst.native_mem_module.blk_mem_gen_v8_4_12_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+blk_mem_gen_v8_4_12 collision detected at time: 155000, Instance: NTT_tb.dut.NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst.NTT_inst.NTT_RAM_0.inst.native_mem_module.blk_mem_gen_v8_4_12_inst, A write address: 0, B  read address: 0
+$finish called at time : 26266 ns : File "C:/Users/eliot/Documents/NTT/NTT_RTL/Dilithium_Pingpong/Code/NTT_tb.v" Line 380

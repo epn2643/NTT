@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Apr 13 17:38:47 2026
+# Process ID         : 32896
+# Current directory  : C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Dilithium_Pipelined.runs/synth_1
+# Command line       : vivado.exe -log Dilithium_NTT_Pipeline_AXI.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Dilithium_NTT_Pipeline_AXI.tcl
+# Log file           : C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Dilithium_Pipelined.runs/synth_1/Dilithium_NTT_Pipeline_AXI.vds
+# Journal file       : C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Dilithium_Pipelined.runs/synth_1\vivado.jou
+# Running On         : EliotsPC
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 5 5600X 6-Core Processor             
+# CPU Frequency      : 3700 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 17084 MB
+# Swap memory        : 20401 MB
+# Total Virtual      : 37485 MB
+# Available Virtual  : 6156 MB
+#-----------------------------------------------------------
+source Dilithium_NTT_Pipeline_AXI.tcl -notrace

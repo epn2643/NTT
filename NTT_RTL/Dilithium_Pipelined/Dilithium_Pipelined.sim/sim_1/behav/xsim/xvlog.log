@@ -1,0 +1,18 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/eliot/Documents/NTT/NTT_RTL/Dilithium_Pipelined/Dilithium_Pipelined.gen/sources_1/ip/blk_mem_gen_1/sim/blk_mem_gen_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/eliot/Documents/NTT/NTT_RTL/Dilithium_Pipelined/Dilithium_Pipelined.gen/sources_1/ip/blk_mem_gen_0/sim/blk_mem_gen_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/eliot/Documents/NTT/NTT_RTL/Dilithium_Pipelined/Code/Butterfly_Unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Butterfly_Unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/eliot/Documents/NTT/NTT_RTL/Dilithium_Pipelined/Code/Dilithium_NTT_Pipeline_AXI.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Dilithium_NTT_Pipeline_AXI
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/eliot/Documents/NTT/NTT_RTL/Dilithium_Pipelined/Code/NTT_Pipelined.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module NTT_Pipelined
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/eliot/Documents/NTT/NTT_RTL/Dilithium_Pipelined/Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/eliot/Documents/NTT/NTT_RTL/Dilithium_Pipelined/Code/increment.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module increment
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/eliot/Documents/NTT/NTT_RTL/Dilithium_Pipelined/Code/NTT_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module NTT_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/eliot/Documents/NTT/NTT_RTL/Dilithium_Pipelined/Dilithium_Pipelined.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

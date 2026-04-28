@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../../Xilinx/2025.2/Vivado/data/rsb/busdef" \
+"../../../../Dilithium_Pipelined_Pingpong.gen/sources_1/ip/blk_mem_gen_2/sim/blk_mem_gen_2.v" \
+"../../../../Dilithium_Pipelined_Pingpong.gen/sources_1/ip/blk_mem_gen_1/sim/blk_mem_gen_1.v" \
+"../../../../Dilithium_Pipelined_Pingpong.gen/sources_1/ip/blk_mem_gen_0/sim/blk_mem_gen_0.v" \
+"../../../../Code/Butterfly_Unit.v" \
+"../../../../Code/Dilithium_NTT_Pingpong_AXI.v" \
+"../../../../Code/NTT_Pingpong.v" \
+"../../../../Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v" \
+"../../../../Code/increment.v" \
+"../../../../Code/NTT_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

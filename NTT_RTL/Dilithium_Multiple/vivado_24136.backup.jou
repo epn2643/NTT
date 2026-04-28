@@ -1,0 +1,31 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Apr 15 13:29:54 2026
+# Process ID         : 24136
+# Current directory  : C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent9728 C:\Users\eliot\Documents\Project\NTT_RTL\Dilithium_Multiple\Dilithium_Parallel.xpr
+# Log file           : C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/vivado.log
+# Journal file       : C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple\vivado.jou
+# Running On         : EliotsLaptop
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 6800U with Radeon Graphics         
+# CPU Frequency      : 2695 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16312 MB
+# Swap memory        : 9126 MB
+# Total Virtual      : 25438 MB
+# Available Virtual  : 12696 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+open_wave_config C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/NTT_tb_behav.wcfg
+source NTT_tb.tcl
+save_wave_config {C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/NTT_tb_behav.wcfg}
+close_sim

@@ -1,0 +1,55 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Apr  7 20:32:44 2026
+# Process ID         : 4544
+# Current directory  : C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent44088 C:\Users\eliot\Documents\Project\NTT_RTL\Dilithium_Pipelined\Dilithium_Pipelined.xpr
+# Log file           : C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/vivado.log
+# Journal file       : C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined\vivado.jou
+# Running On         : EliotsPC
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 5 5600X 6-Core Processor             
+# CPU Frequency      : 3700 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 17084 MB
+# Swap memory        : 22939 MB
+# Total Virtual      : 40024 MB
+# Available Virtual  : 7941 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Dilithium_Pipelined.xpr
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Code/NTT_Pipeline.v] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Code/NTT_RTL_AXI_Final.v] -no_script -reset -force -quiet
+remove_files  {C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Code/NTT_Pipeline.v C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Code/NTT_RTL_AXI_Final.v}
+add_files -norecurse {C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Code/Dilithium_NTT_Pipeline_AXI.v C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Code/NTT_Pipelined.v}
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+add_files -norecurse C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Code/Butterfly_Unit.v
+update_compile_order -fileset sources_1
+launch_simulation
+open_wave_config C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/NTT_tb_behav.wcfg
+source NTT_tb.tcl
+save_wave_config {C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/NTT_tb_behav.wcfg}
+reset_run blk_mem_gen_1_synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+add_files -fileset constrs_1 -norecurse C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Code/zybo_ooc.xdc
+set_property USED_IN {synthesis implementation out_of_context} [get_files -all C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/Code/zybo_ooc.xdc]
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+close_design
+launch_simulation -mode post-implementation -type functional
+open_wave_config C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Pipelined/NTT_tb_behav.wcfg
+source NTT_tb.tcl
+report_utilization -hierarchical_min_primitive_count 50 -name utilization_1
+close_sim
+close_sim

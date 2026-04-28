@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="NTT_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="NTT_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="99,858.416 ns"></ZoomStartTime>
+      <ZoomEndTime time="100,028.317 ns"></ZoomEndTime>
+      <Cursor1Time time="99,859.316 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="370"></NameColumnWidth>
+      <ValueColumnWidth column_width="119"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="36" />
+   <wvobject fp_name="group680" type="group">
+      <obj_property name="label">BU_0_Bram_0</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group549" type="group">
+      <obj_property name="label">BU_0_Bram_1</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group681" type="group">
+      <obj_property name="label">BU_1_Bram_0</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group549" type="group">
+      <obj_property name="label">BU_1_Bram_1</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group682" type="group">
+      <obj_property name="label">BU_2_Bram_0</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group549" type="group">
+      <obj_property name="label">BU_2_Bram_1</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group683" type="group">
+      <obj_property name="label">BU_3_Bram_0</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group549" type="group">
+      <obj_property name="label">BU_3_Bram_1</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group1677" type="group">
+      <obj_property name="label">wasd</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_1/wea" type="array">
+         <obj_property name="ElementShortName">wea[0:0]</obj_property>
+         <obj_property name="ObjectShortName">wea[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_1/dina" type="array">
+         <obj_property name="ElementShortName">dina[31:0]</obj_property>
+         <obj_property name="ObjectShortName">dina[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_1/addra" type="array">
+         <obj_property name="ElementShortName">addra[5:0]</obj_property>
+         <obj_property name="ObjectShortName">addra[5:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/read_from" type="logic">
+         <obj_property name="ElementShortName">read_from</obj_property>
+         <obj_property name="ObjectShortName">read_from</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_0/rj" type="array">
+         <obj_property name="ElementShortName">rj[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rj[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_0/rjl" type="array">
+         <obj_property name="ElementShortName">rjl[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rjl[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_0/butt_p" type="array">
+         <obj_property name="ElementShortName">butt_p[31:0]</obj_property>
+         <obj_property name="ObjectShortName">butt_p[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_0/butt_m" type="array">
+         <obj_property name="ElementShortName">butt_m[31:0]</obj_property>
+         <obj_property name="ObjectShortName">butt_m[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_1/rj" type="array">
+         <obj_property name="ElementShortName">rj[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rj[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_1/rjl" type="array">
+         <obj_property name="ElementShortName">rjl[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rjl[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_2/rj" type="array">
+         <obj_property name="ElementShortName">rj[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rj[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_2/rjl" type="array">
+         <obj_property name="ElementShortName">rjl[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rjl[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_3/rj" type="array">
+         <obj_property name="ElementShortName">rj[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rj[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_3/rjl" type="array">
+         <obj_property name="ElementShortName">rjl[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rjl[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/stall_n" type="logic">
+         <obj_property name="ElementShortName">stall_n</obj_property>
+         <obj_property name="ObjectShortName">stall_n</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_1_data_out_b" type="array">
+      <obj_property name="ElementShortName">BU_0_BRAM_1_data_out_b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BU_0_BRAM_1_data_out_b[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_1_BRAM_1_data_out_b" type="array">
+      <obj_property name="ElementShortName">BU_1_BRAM_1_data_out_b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BU_1_BRAM_1_data_out_b[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_2_BRAM_1_data_out_b" type="array">
+      <obj_property name="ElementShortName">BU_2_BRAM_1_data_out_b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BU_2_BRAM_1_data_out_b[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_3_BRAM_1_data_out_b" type="array">
+      <obj_property name="ElementShortName">BU_3_BRAM_1_data_out_b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BU_3_BRAM_1_data_out_b[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_1/addrb" type="array">
+      <obj_property name="ElementShortName">addrb[5:0]</obj_property>
+      <obj_property name="ObjectShortName">addrb[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_1/doutb" type="array">
+      <obj_property name="ElementShortName">doutb[31:0]</obj_property>
+      <obj_property name="ObjectShortName">doutb[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/ext_mem_rw_b" type="logic">
+      <obj_property name="ElementShortName">ext_mem_rw_b</obj_property>
+      <obj_property name="ObjectShortName">ext_mem_rw_b</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/ext_mem_bank_b" type="array">
+      <obj_property name="ElementShortName">ext_mem_bank_b[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ext_mem_bank_b[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/state_read" type="array">
+      <obj_property name="ElementShortName">state_read[1:0]</obj_property>
+      <obj_property name="ObjectShortName">state_read[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/addrb_ram" type="array">
+      <obj_property name="ElementShortName">addrb_ram[5:0]</obj_property>
+      <obj_property name="ObjectShortName">addrb_ram[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_raddr_rj" type="array">
+      <obj_property name="ElementShortName">BU_raddr_rj[5:0]</obj_property>
+      <obj_property name="ObjectShortName">BU_raddr_rj[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_raddr_rjl" type="array">
+      <obj_property name="ElementShortName">BU_raddr_rjl[5:0]</obj_property>
+      <obj_property name="ObjectShortName">BU_raddr_rjl[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_waddr_rj" type="array">
+      <obj_property name="ElementShortName">BU_waddr_rj[5:0]</obj_property>
+      <obj_property name="ObjectShortName">BU_waddr_rj[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_waddr_rjl" type="array">
+      <obj_property name="ElementShortName">BU_waddr_rjl[5:0]</obj_property>
+      <obj_property name="ObjectShortName">BU_waddr_rjl[5:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/ext_mem_bank_a" type="array">
+      <obj_property name="ElementShortName">ext_mem_bank_a[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ext_mem_bank_a[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/ext_mem_bank_b" type="array">
+      <obj_property name="ElementShortName">ext_mem_bank_b[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ext_mem_bank_b[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/ext_mem_bank_b" type="array">
+      <obj_property name="ElementShortName">ext_mem_bank_b[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ext_mem_bank_b[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/state_read" type="array">
+      <obj_property name="ElementShortName">state_read[1:0]</obj_property>
+      <obj_property name="ObjectShortName">state_read[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/addrb_ram" type="array">
+      <obj_property name="ElementShortName">addrb_ram[5:0]</obj_property>
+      <obj_property name="ObjectShortName">addrb_ram[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARVALID" type="logic">
+      <obj_property name="ElementShortName">S_AXI_ARVALID</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_ARVALID</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARREADY" type="logic">
+      <obj_property name="ElementShortName">S_AXI_ARREADY</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_ARREADY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARADDR" type="array">
+      <obj_property name="ElementShortName">S_AXI_ARADDR[10:0]</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_ARADDR[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="vbus61" type="vbus">
+      <obj_property name="label">wasd</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARADDR[10]" type="logic">
+         <obj_property name="ElementShortName">[10]</obj_property>
+         <obj_property name="ObjectShortName">[10]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARADDR[9]" type="logic">
+         <obj_property name="ElementShortName">[9]</obj_property>
+         <obj_property name="ObjectShortName">[9]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARADDR[8]" type="logic">
+         <obj_property name="ElementShortName">[8]</obj_property>
+         <obj_property name="ObjectShortName">[8]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARADDR[7]" type="logic">
+         <obj_property name="ElementShortName">[7]</obj_property>
+         <obj_property name="ObjectShortName">[7]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARADDR[6]" type="logic">
+         <obj_property name="ElementShortName">[6]</obj_property>
+         <obj_property name="ObjectShortName">[6]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARADDR[5]" type="logic">
+         <obj_property name="ElementShortName">[5]</obj_property>
+         <obj_property name="ObjectShortName">[5]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARADDR[4]" type="logic">
+         <obj_property name="ElementShortName">[4]</obj_property>
+         <obj_property name="ObjectShortName">[4]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARADDR[3]" type="logic">
+         <obj_property name="ElementShortName">[3]</obj_property>
+         <obj_property name="ObjectShortName">[3]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/S_AXI_ARADDR[2]" type="logic">
+         <obj_property name="ElementShortName">[2]</obj_property>
+         <obj_property name="ObjectShortName">[2]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/control_reg_start" type="array">
+      <obj_property name="ElementShortName">control_reg_start[31:0]</obj_property>
+      <obj_property name="ObjectShortName">control_reg_start[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/NTT_tb/dut/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/control_reg_done" type="array">
+      <obj_property name="ElementShortName">control_reg_done[31:0]</obj_property>
+      <obj_property name="ObjectShortName">control_reg_done[31:0]</obj_property>
+   </wvobject>
+</wave_config>

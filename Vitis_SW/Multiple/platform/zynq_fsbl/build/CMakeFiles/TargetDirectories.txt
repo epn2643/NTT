@@ -1,0 +1,4 @@
+C:/Users/eliot/Documents/Project/NTT_RTL_Vitis/Multiple/platform/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
+C:/Users/eliot/Documents/Project/NTT_RTL_Vitis/Multiple/platform/zynq_fsbl/build/CMakeFiles/print_build_info.dir
+C:/Users/eliot/Documents/Project/NTT_RTL_Vitis/Multiple/platform/zynq_fsbl/build/CMakeFiles/edit_cache.dir
+C:/Users/eliot/Documents/Project/NTT_RTL_Vitis/Multiple/platform/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir

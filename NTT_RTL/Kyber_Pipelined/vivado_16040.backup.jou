@@ -1,0 +1,44 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Apr  8 07:57:02 2026
+# Process ID         : 16040
+# Current directory  : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pipelined
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent34776 C:\Users\eliot\Documents\Project\NTT_RTL\Kyber_Pipelined\Kyber_Pipelined.xpr
+# Log file           : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pipelined/vivado.log
+# Journal file       : C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pipelined\vivado.jou
+# Running On         : EliotsPC
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 5 5600X 6-Core Processor             
+# CPU Frequency      : 3700 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 17084 MB
+# Swap memory        : 20401 MB
+# Total Virtual      : 37485 MB
+# Available Virtual  : 3295 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pipelined/Kyber_Pipelined.xpr
+update_compile_order -fileset sources_1
+ipx::package_project -root_dir C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pipelined/ip_repo -vendor xilinx.com -library user -taxonomy /UserIP -import_files -set_current false -force
+ipx::unload_core c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pipelined/ip_repo/component.xml
+ipx::edit_ip_in_project -upgrade true -name tmp_edit_project -directory C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pipelined/ip_repo c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pipelined/ip_repo/component.xml
+update_compile_order -fileset sources_1
+current_project Kyber_Pipelined
+update_compile_order -fileset sources_1
+current_project tmp_edit_project
+ipx::merge_project_changes files [ipx::current_core]
+set_property core_revision 2 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+set_property  ip_repo_paths  {c:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pipelined/ip_repo c:/Users/eliot/Documents/Project/ip_repo} [current_project]
+update_ip_catalog

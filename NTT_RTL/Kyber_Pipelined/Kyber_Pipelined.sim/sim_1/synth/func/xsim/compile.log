@@ -1,0 +1,26 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pipelined/Kyber_Pipelined.sim/sim_1/synth/func/xsim/NTT_tb_func_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module NTT_Pipeline
+INFO: [VRFC 10-311] analyzing module NTT_RTL_AXI_Final
+INFO: [VRFC 10-311] analyzing module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_1
+INFO: [VRFC 10-311] analyzing module increment
+INFO: [VRFC 10-311] analyzing module mult_gen_0
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_prim_wrapper
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_v8_4_12
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_v8_4_12_synth
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_1_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_1_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_1_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_1_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_1_blk_mem_gen_v8_4_12
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_1_blk_mem_gen_v8_4_12_synth
+INFO: [VRFC 10-311] analyzing module mult_gen_0_mult_gen_v12_0_24
+INFO: [VRFC 10-311] analyzing module mult_gen_0_dsp
+INFO: [VRFC 10-311] analyzing module mult_gen_0_mult_gen_v12_0_24_viv
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/eliot/Documents/Project/NTT_RTL/Kyber_Pipelined/Code/NTT_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module NTT_tb

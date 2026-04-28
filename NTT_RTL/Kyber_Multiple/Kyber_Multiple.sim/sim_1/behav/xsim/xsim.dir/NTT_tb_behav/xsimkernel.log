@@ -1,0 +1,7 @@
+Running: xsim.dir/NTT_tb_behav/xsimk.exe -simmode gui -wdb NTT_tb_behav.wdb -simrunnum 0 -socket 50768
+Design successfully loaded
+Design Loading Memory Usage: 12328 KB (Peak: 12328 KB)
+Design Loading CPU Usage: 77 ms
+Simulation completed
+Simulation Memory Usage: 23360 KB (Peak: 23360 KB)
+Simulation CPU Usage: 436 ms

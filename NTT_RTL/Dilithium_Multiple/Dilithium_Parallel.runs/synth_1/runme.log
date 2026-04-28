@@ -1,0 +1,375 @@
+
+*** Running vivado
+    with args -log Dilithium_NTT_Multiple_AXI.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Dilithium_NTT_Multiple_AXI.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Apr 15 12:45:11 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source Dilithium_NTT_Multiple_AXI.tcl -notrace
+create_project: Time (s): cpu = 00:00:19 ; elapsed = 00:00:13 . Memory (MB): peak = 566.395 ; gain = 259.266
+Command: synth_design -top Dilithium_NTT_Multiple_AXI -part xc7z020clg400-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 416
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1349.863 ; gain = 541.016
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Dilithium_NTT_Multiple_AXI' [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/Dilithium_NTT_Multiple_AXI.v:4]
+INFO: [Synth 8-6157] synthesizing module 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI' [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v:4]
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 11 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v:139]
+INFO: [Synth 8-6157] synthesizing module 'NTT_Multiple' [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/NTT_Multiple.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Memory' [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/Memory.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_0' [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.runs/synth_1/.Xil/Vivado-23356-EliotsLaptop/realtime/blk_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_0' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.runs/synth_1/.Xil/Vivado-23356-EliotsLaptop/realtime/blk_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Memory' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/Memory.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Control_Unit' [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/Control_Unit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Control_Unit' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/Control_Unit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Butterfly_Unit' [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/Butterfly_Unit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'mult_gen_0' [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.runs/synth_1/.Xil/Vivado-23356-EliotsLaptop/realtime/mult_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'mult_gen_0' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.runs/synth_1/.Xil/Vivado-23356-EliotsLaptop/realtime/mult_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Butterfly_Unit' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/Butterfly_Unit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_1' [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.runs/synth_1/.Xil/Vivado-23356-EliotsLaptop/realtime/blk_mem_gen_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_1' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.runs/synth_1/.Xil/Vivado-23356-EliotsLaptop/realtime/blk_mem_gen_1_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_2' [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.runs/synth_1/.Xil/Vivado-23356-EliotsLaptop/realtime/blk_mem_gen_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_2' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.runs/synth_1/.Xil/Vivado-23356-EliotsLaptop/realtime/blk_mem_gen_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'NTT_Multiple' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/NTT_Multiple.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'Dilithium_NTT_Multiple_AXI' (0#1) [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/Dilithium_NTT_Multiple_AXI.v:4]
+WARNING: [Synth 8-6014] Unused sequential element axi_awaddr_reg was removed.  [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v:134]
+WARNING: [Synth 8-6014] Unused sequential element wea_ram_reg was removed.  [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI.v:222]
+WARNING: [Synth 8-7129] Port rst in module Memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ext_we_a[0] in module Memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWADDR[1] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWADDR[0] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[2] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[1] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[0] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_WSTRB[3] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_WSTRB[2] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_WSTRB[1] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_WSTRB[0] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[2] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[1] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[0] in module NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1480.906 ; gain = 672.059
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1480.906 ; gain = 672.059
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1480.906 ; gain = 672.059
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.079 . Memory (MB): peak = 1480.906 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_0'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_0'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_1'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_0_BRAM_1'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_1_BRAM_0'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_1_BRAM_0'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_1_BRAM_1'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_1_BRAM_1'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_2_BRAM_0'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_2_BRAM_0'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_2_BRAM_1'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_2_BRAM_1'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_3_BRAM_0'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_3_BRAM_0'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_3_BRAM_1'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/mem_inst/BU_3_BRAM_1'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_1_1/blk_mem_gen_1/blk_mem_gen_1_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/ROM_0_inst'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_1_1/blk_mem_gen_1/blk_mem_gen_1_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/ROM_0_inst'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_2_1/blk_mem_gen_2/blk_mem_gen_2_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/ROM_1_inst'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/blk_mem_gen_2_1/blk_mem_gen_2/blk_mem_gen_2_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/ROM_1_inst'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_0/NTT_MULT'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_0/NTT_MULT'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_1/NTT_MULT'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_1/NTT_MULT'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_2/NTT_MULT'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_2/NTT_MULT'
+Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_3/NTT_MULT'
+Finished Parsing XDC File [c:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.gen/sources_1/ip/mult_gen_0/mult_gen_0/mult_gen_0_in_context.xdc] for cell 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_3/NTT_MULT'
+Parsing XDC File [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/zybo_ooc.xdc]
+Finished Parsing XDC File [C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Code/zybo_ooc.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1548.477 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.097 . Memory (MB): peak = 1548.477 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 1548.477 ; gain = 739.629
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 1548.477 ; gain = 739.629
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 1548.477 ; gain = 739.629
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_write_reg' in module 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI'
+INFO: [Synth 8-802] inferred FSM for state register 'state_read_reg' in module 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   Widle |                               00 |                               00
+                   Waddr |                               01 |                               10
+                   Wdata |                               10 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_write_reg' using encoding 'sequential' in module 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   Ridle |                               00 |                               00
+                   Raddr |                               01 |                               01
+                    Rmem |                               10 |                               10
+                   Rdata |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_read_reg' using encoding 'sequential' in module 'NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1548.477 ; gain = 739.629
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   4 Input   96 Bit       Adders := 4     
+	   3 Input   64 Bit       Adders := 4     
+	   3 Input   32 Bit       Adders := 5     
+	   2 Input   32 Bit       Adders := 5     
+	   5 Input   32 Bit       Adders := 4     
+	   2 Input    8 Bit       Adders := 2     
+	   2 Input    7 Bit       Adders := 2     
+	   3 Input    7 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 8     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 2     
++---Registers : 
+	               96 Bit    Registers := 4     
+	               64 Bit    Registers := 4     
+	               32 Bit    Registers := 23    
+	               11 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                7 Bit    Registers := 1     
+	                6 Bit    Registers := 15    
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 3     
+	                1 Bit    Registers := 12    
++---Muxes : 
+	   4 Input   32 Bit        Muxes := 2     
+	   2 Input   32 Bit        Muxes := 60    
+	   3 Input   32 Bit        Muxes := 2     
+	   2 Input    6 Bit        Muxes := 39    
+	   4 Input    6 Bit        Muxes := 8     
+	   3 Input    6 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 1     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 5     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 28    
+	   4 Input    1 Bit        Muxes := 11    
+	   3 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port rst in module Memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ext_we_a[0] in module Memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awaddr[1] in module Dilithium_NTT_Multiple_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awaddr[0] in module Dilithium_NTT_Multiple_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[2] in module Dilithium_NTT_Multiple_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[1] in module Dilithium_NTT_Multiple_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[0] in module Dilithium_NTT_Multiple_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_wstrb[3] in module Dilithium_NTT_Multiple_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_wstrb[2] in module Dilithium_NTT_Multiple_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_wstrb[1] in module Dilithium_NTT_Multiple_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_wstrb[0] in module Dilithium_NTT_Multiple_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[2] in module Dilithium_NTT_Multiple_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[1] in module Dilithium_NTT_Multiple_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[0] in module Dilithium_NTT_Multiple_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1576.230 ; gain = 767.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:45 ; elapsed = 00:00:48 . Memory (MB): peak = 1693.840 ; gain = 884.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:47 ; elapsed = 00:00:49 . Memory (MB): peak = 1729.293 ; gain = 920.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 1729.293 ; gain = 920.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:55 ; elapsed = 00:00:57 . Memory (MB): peak = 1957.711 ; gain = 1148.863
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:55 ; elapsed = 00:00:57 . Memory (MB): peak = 1957.711 ; gain = 1148.863
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:55 ; elapsed = 00:00:57 . Memory (MB): peak = 1957.711 ; gain = 1148.863
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:55 ; elapsed = 00:00:57 . Memory (MB): peak = 1957.711 ; gain = 1148.863
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:55 ; elapsed = 00:00:58 . Memory (MB): peak = 1957.711 ; gain = 1148.863
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:55 ; elapsed = 00:00:58 . Memory (MB): peak = 1957.711 ; gain = 1148.863
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++---------------------------+-------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name                | RTL Name                                                                            | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++---------------------------+-------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Dilithium_NTT_Multiple_AXI | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/BU_waddr_rj_reg[5]  | 5      | 6     | YES          | NO                 | YES               | 6      | 0       | 
+|Dilithium_NTT_Multiple_AXI | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/BU_waddr_rjl_reg[5] | 5      | 6     | YES          | NO                 | YES               | 6      | 0       | 
++---------------------------+-------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |blk_mem_gen_1 |         1|
+|2     |blk_mem_gen_2 |         1|
+|3     |mult_gen_0    |         4|
+|4     |blk_mem_gen_0 |         8|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+--------------+------+
+|      |Cell          |Count |
++------+--------------+------+
+|1     |blk_mem_gen   |     1|
+|2     |blk_mem_gen_0 |     7|
+|9     |blk_mem_gen   |     2|
+|11    |mult_gen      |     1|
+|12    |mult_gen_0    |     3|
+|15    |CARRY4        |   208|
+|16    |LUT1          |    20|
+|17    |LUT2          |   886|
+|18    |LUT3          |   378|
+|19    |LUT4          |   246|
+|20    |LUT5          |   103|
+|21    |LUT6          |   663|
+|22    |MUXF7         |     1|
+|23    |SRL16E        |    12|
+|24    |FDRE          |  1230|
+|25    |FDSE          |     1|
++------+--------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:55 ; elapsed = 00:00:58 . Memory (MB): peak = 1957.711 ; gain = 1148.863
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 14 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:40 ; elapsed = 00:00:54 . Memory (MB): peak = 1957.711 ; gain = 1081.293
+Synthesis Optimization Complete : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 1957.711 ; gain = 1148.863
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.079 . Memory (MB): peak = 1957.711 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 209 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1960.434 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 106c6191
+INFO: [Common 17-83] Releasing license: Synthesis
+39 Infos, 30 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:04 ; elapsed = 00:01:09 . Memory (MB): peak = 1960.434 ; gain = 1382.707
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 1960.434 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/eliot/Documents/Project/NTT_RTL/Dilithium_Multiple/Dilithium_Parallel.runs/synth_1/Dilithium_NTT_Multiple_AXI.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Dilithium_NTT_Multiple_AXI_utilization_synth.rpt -pb Dilithium_NTT_Multiple_AXI_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Apr 15 12:46:41 2026...

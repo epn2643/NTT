@@ -1,0 +1,91 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sun Apr  5 19:18:32 2026
+| Host         : EliotsPC running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file NTT_RTL_AXI_Final_control_sets_placed.rpt
+| Design       : NTT_RTL_AXI_Final
+| Device       : xc7z020
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    13 |
+|    Minimum number of control sets                        |    13 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    29 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    13 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     3 |
+| >= 6 to < 8        |     4 |
+| >= 8 to < 10       |     2 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     4 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              20 |            7 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |             511 |          146 |
+| Yes          | No                    | No                     |               9 |            4 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             111 |           41 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++---------------+-------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------+------------------+----------------+--------------+
+|  Clock Signal |                                    Enable Signal                                    |                                   Set/Reset Signal                                  | Slice Load Count | Bel Load Count | Bels / Slice |
++---------------+-------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------+------------------+----------------+--------------+
+|  s00_axi_aclk | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/sel                 | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/ROM_addr[7]_i_1_n_0 |                1 |              4 |         4.00 |
+|  s00_axi_aclk | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/len_0[0]            | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/len_0[4]_i_1_n_0    |                2 |              5 |         2.50 |
+|  s00_axi_aclk | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/stall_n             | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/ROM_addr[7]_i_1_n_0 |                3 |              5 |         1.67 |
+|  s00_axi_aclk | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/ext_mem_rw_a                         | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_2/SR[0]             |                3 |              6 |         2.00 |
+|  s00_axi_aclk | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/addrb_ram[0]                         | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_2/SR[0]             |                1 |              6 |         6.00 |
+|  s00_axi_aclk | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/stall_n             | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/len_0[4]_i_1_n_0    |                4 |              6 |         1.50 |
+|  s00_axi_aclk | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/start_0[6]_i_2_n_0  | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/start_0[6]_i_1_n_0  |                3 |              7 |         2.33 |
+|  s00_axi_aclk | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/ROM_addr[7]_i_2_n_0 | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/ROM_addr[7]_i_1_n_0 |                3 |              8 |         2.67 |
+|  s00_axi_aclk | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/axi_araddr[10]_i_1_n_0               |                                                                                     |                4 |              9 |         2.25 |
+|  s00_axi_aclk |                                                                                     |                                                                                     |                7 |             32 |         4.57 |
+|  s00_axi_aclk | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/control_reg_start0                   | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_2/SR[0]             |               10 |             32 |         3.20 |
+|  s00_axi_aclk | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/CU_inst/E[0]                | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_2/SR[0]             |               11 |             32 |         2.91 |
+|  s00_axi_aclk |                                                                                     | NTT_RTL_AXI_Final_slave_lite_v1_0_S00_AXI_inst/NTT_inst/BU_inst_2/SR[0]             |              146 |            511 |         3.50 |
++---------------+-------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------+------------------+----------------+--------------+
+
+
